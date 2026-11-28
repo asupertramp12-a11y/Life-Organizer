@@ -8,3 +8,4 @@ life-organizer-backup*.json
 .impeccable/questions/
 .impeccable/live/
 .impeccable/critique/
+*.zip
